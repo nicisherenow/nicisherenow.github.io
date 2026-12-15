@@ -1,220 +1,731 @@
-<!DOCTYPE HTML>
-<!--
-	Telephasic by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Nicholas Talbot</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
-	</head>
-	<body class="homepage is-preload">
-		<div id="page-wrapper">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nicholas Talbot | Senior Software Engineer</title>
+  <meta name="description" content="Senior Software Engineer specializing in regulated cloud infrastructure, EHR integrations, full-stack architecture, and high-growth healthcare AI platforms." />
+  <style>
+    :root {
+      --bg: #090d16;
+      --bg-elevated: #0f1624;
+      --bg-card: #131c2e;
+      --bg-card-hover: #182338;
+      --border: #1e293b;
+      --border-hover: #334155;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent: #3b82f6;
+      --accent-hover: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.12);
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.12);
+      --shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+    }
 
-			<!-- Header -->
-				<div id="header-wrapper">
-					<div id="header" class="container">
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-						<!-- Logo -->
-							<h1 id="logo"><a href="/">Nicholas Talbot</a></h1>
+    html {
+      scroll-behavior: smooth;
+    }
 
-						<!-- Nav -->
-							<nav id="nav">
-								<ul>
-									<li>
-										<a>Menu</a>
-										<ul>
-											<li><a href="https://target-cdfm.onrender.com/" target='_blank' rel="noreferrer">Targét</a></li>
-											<li><a href="https://not-ok-cupid.onrender.com/" target='_blank' rel="noreferrer">Not OK, Cupid</a></li>
-											<li><a href="https://drive.google.com/file/d/1-EWAVz0eevy-4UMEQvjWVymCXmnUEmWc/view?usp=sharing" target='_blank' rel="noreferrer">Resumé</a></li>
-											<li>
-												<a>Tech Stack:</a>
-												<ul class="drop-down-ception">
-													<i class="devicon-css3-plain"> CSS 3</i>
-													<i class="devicon-express-original"> Express</i>
-													<i class="devicon-flask-original"> Flask</i>
-													<i class="devicon-git-plain"> Git</i>
-													<i class="devicon-github-original"> Github</i>
-													<i class="devicon-html5-plain"> Html 5</i>
-													<i class="devicon-javascript-plain"> JavaScript</i>
-													<i class="devicon-nodejs-plain"> Node.js</i>
-													<i class="devicon-postgresql-plain"> PostgreSQL</i>
-													<i class="devicon-python-plain"> Python</i>
-													<i class="devicon-react-original"> React</i>
-													<i class="devicon-redux-original"> Redux</i>
-													<i class="devicon-sequelize-plain"> Sequelize</i>
-													<i class="devicon-sqlalchemy-plain"> SQLAlchemy</i>
-													<i class="devicon-sqlite-plain"> SQLite3</i>
-												</ul>
-											</li>
-										</ul>
-									</li>
-								</ul>
-							</nav>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 0%, rgba(59, 130, 246, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.05) 0%, transparent 40%);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
 
-					</div>
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-					<!-- Hero -->
-						<section id="hero" class="container">
-							<header>
-								<img id='home-pic' src="./assets/css/images/home-me.jpg" alt="me" />
-								<h2>Hello, I'm Nicholas Talbot, many
-								<br />
-								thanks for checking out my portfolio.</h2>
-							</header>
-							<p>I am a full-stack software engineer with a passion for teamwork.
-								<br />
-								I have extensive experience in developing web applications using technologies
-								<br />
-								such as JavaScript, React, PostgresQL, and Python. My love for coding and desire
-								<br />
-								 to create user-friendly and innovative software solutions has driven my career
-								 <br /> thus far. I am always striving to expand my skill set and increase my skill competency.
-								</p>
-						</section>
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(9, 13, 22, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
 
-				</div>
+    .nav-container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0.95rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
 
-			<!-- Features 1 -->
-				<div class="wrapper">
-					<div class="container">
-						<div class="row">
-							<section class="col-6 col-12-narrower feature">
-								<div class="image-wrapper first">
-									<i href="#" class="image featured first"><img src="./assets/css/images/shopping-home.png" alt="" /></i>
-								</div>
-								<header>
-									<h2>Targét</h2>
-								</header>
-								<p>This is a Target inspired web app with a new twist, it is called Targét. It's got the same stuff as Target but it's more expensive! Using a Flask/SQLAlchemy backend and a React.js frontend I was able to implement 3 functional features in just under 2 weeks including planning. Currently, you are able to add items to your cart or wishlist and also review items present. I used Redux.js for state management for this project. More features coming soon! Including a product search~.</p>
-								<ul class="actions">
-									<li><a href="https://target-cdfm.onrender.com/" target='_blank' rel="noreferrer" class="button">Visit my site</a></li>
-									<li><a href="https://github.com/nicisherenow/Targ-t" target='_blank' rel="noreferrer" class="button">Check out the repo</a></li>
-								</ul>
-							</section>
-							<section class="col-6 col-12-narrower feature">
-								<div class="image-wrapper">
-									<i href="#" class="image featured"><img src="./assets/css/images/home-noc.png" alt="" /></i>
-								</div>
-								<header>
-									<h2>Not OK, Cupid</h2>
-								</header>
-								<p>Not OK, Cupid is an OK Cupid inspired web application which was built by a group of 4 developers, including myself. Our site can be used to create a user, view current users, message mismatches(people whom you have disliked and have also disliked you back), answer some cheeky personality questions, and just enjoy yourself while browsing the page.</p>
-								<ul class="actions">
-									<li><a href="https://not-ok-cupid.onrender.com/" target='_blank' rel="noreferrer" class="button">Visit our site</a></li>
-									<li><a href="https://github.com/owencshoop/notOKcupid" target='_blank' rel="noreferrer" class="button">Check out the repo</a></li>
-								</ul>
-							</section>
-						</div>
-					</div>
-				</div>
+    .logo {
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 0.6px;
+      color: var(--text-primary);
+    }
 
-			<!-- Promo -->
-				<div id="promo-wrapper">
-					<section id="promo">
-						<h2>Those web apps were developed using these skills:</h2>
-						<div class="devicon-size">
-							<i class="devicon-flask-original tooltip"><span class="tooltiptext">Flask</span></i>
-							<i class="devicon-react-original tooltip"><span class="tooltiptext">React</span></i>
-							<i class="devicon-redux-original tooltip"><span class="tooltiptext">Redux</span></i>
-							<i class="devicon-python-plain tooltip"><span class="tooltiptext">Python</span></i>
-							<i class="devicon-sqlalchemy-plain tooltip"><span class="tooltiptext">SQLAlchemy</span></i>
-						</div>
-						<div class="devicon-size">
-							<i class="devicon-postgresql-plain tooltip"><span class="tooltiptext">PostgreSQL</span></i>
-							<i class="devicon-sqlite-plain tooltip"><span class="tooltiptext">SQLite3</span></i>
-							<i class="devicon-javascript-plain tooltip"><span class="tooltiptext">JavaScript</span></i>
-							<i class="devicon-express-original tooltip"><span class="tooltiptext">Express</span></i>
-							<i class="devicon-sequelize-plain tooltip"><span class="tooltiptext">Sequelize</span></i>
-						</div>
-						<div class="devicon-size">
-							<i class="devicon-github-original tooltip"><span class="tooltiptext">Github</span></i>
-							<i class="devicon-git-plain tooltip"><span class="tooltiptext">Git</span></i>
-							<i class="devicon-html5-plain tooltip"><span class="tooltiptext">HTML 5</span></i>
-							<i class="devicon-css3-plain tooltip"><span class="tooltiptext">CSS 3</span></i>
-							<i class="devicon-nodejs-plain tooltip"><span class="tooltiptext">Nodejs</span></i>
-						</div>
+    .logo span {
+      color: var(--accent);
+    }
 
+    nav {
+      display: flex;
+      gap: 1.75rem;
+      align-items: center;
+    }
 
+    nav a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+    }
 
+    nav a:hover {
+      color: var(--text-primary);
+    }
 
-					</section>
-				</div>
+    .nav-cta {
+      padding: 0.45rem 0.95rem;
+      background: var(--accent-soft);
+      color: var(--accent-hover) !important;
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-radius: 7px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
 
-			<!-- Features 2 -->
-				<div class="wrapper">
-					<section class="container">
-						<header class="major">
-							<h2>I also really enjoy react to make lightweight apps for myself and family.</h2>
-							<p>So far I have made three. One of them even makes an appearance as an ad in Targét on the cart page if there is at least one item in your cart.</p>
-						</header>
-						<div class="row features">
-							<section class="col-4 col-12-narrower feature">
-								<div class="image-wrapper first">
-									<a href="https://click-it-free-new.netlify.app/" class="image featured" target='_blank' rel="noreferrer"><img src="./assets/css/images/click-it.png" alt="" /></a>
-								</div>
-								<p>Click it is a lightweight react app that allows you to click on numbers to increase the number in the center. I made this app to entertain me when I have to stand in lines or just want something to relax and do at the end of the day. There are 3 different modes!</p>
-							</section>
-							<section class="col-4 col-12-narrower feature">
-								<div class="image-wrapper">
-									<a href="https://dictionary-free.netlify.app/" class="image featured" target='_blank' rel="noreferrer"><img src="./assets/css/images/ez-dict.png" alt="" /></a>
-								</div>
-								<p>Easy Dictionary is a lightweight web application that leverages TypeScript and a third party API in order to define words quickly and without ads.</p>
-							</section>
-							<section class="col-4 col-12-narrower feature">
-								<div class="image-wrapper">
-									<a href="https://math-it-free-new.netlify.app/" class="image featured" target='_blank' rel="noreferrer"><img src="./assets/css/images/math-it.png" alt="" /></a>
-								</div>
-								<p>Math it is a lightweight react app that allows you to practice math varying between addition, subtraction, multiplication, and division. Try and see how high you can get your streak! I made this app to entertain my little niece while she practices her times tables.</p>
-							</section>
-						</div>
-					</section>
-				</div>
+    .nav-cta:hover {
+      background: var(--accent);
+      color: #ffffff !important;
+      border-color: var(--accent);
+    }
 
-			<!-- Footer -->
-				<div id="footer-wrapper">
-					<div id="footer" class="container">
-						<header class="major">
-							<h2>Contact Me</h2>
-							<p>Here are my links:</p>
-						</header>
-					</div>
-					<div id="contact-icon">
-						<a href="https://github.com/nicisherenow" target='_blank' rel="noreferrer">
-							<div class="icon brands fa-github"></div>
-						</a>
-						<a href="https://www.linkedin.com/in/nicholas-talbot-5441a4242/" target='_blank' rel="noreferrer">
-							<div class="icon brands fa-linkedin"></div>
-						</a>
-						<a href="https://angel.co/u/nicholas-talbot-1" target='_blank' rel="noreferrer">
-							<div class="icon brands fa-angellist"></div>
-						</a>
-					</div>
-					<div class="back-button"><a href="/" class="button">Back to Top</a></div>
-					<div id="copyright" class="container">
-						<ul class="menu">
-							<li>&copy; Nicholas Talbot. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-						</ul>
-					</div>
-				</div>
+    /* Layout Container */
+    main {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
 
-		</div>
+    section {
+      padding: 4.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.dropotron.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+    section:last-of-type {
+      border-bottom: none;
+    }
 
-	</body>
+    /* Hero Section */
+    .hero {
+      padding: 5.5rem 0 4.5rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.38rem 0.9rem;
+      border-radius: 9999px;
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(16, 185, 129, 0.25);
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 8px var(--emerald);
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.45rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.25rem;
+      background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.12rem;
+      color: var(--text-secondary);
+      max-width: 720px;
+      margin-bottom: 2.1rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 3.25rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.72rem 1.35rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Metrics Strip */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+    }
+
+    .metric-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem;
+      box-shadow: var(--shadow);
+    }
+
+    .metric-value {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.2;
+      margin-bottom: 0.35rem;
+    }
+
+    .metric-label {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    /* Section Headings */
+    .section-header {
+      margin-bottom: 2.25rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent-hover);
+      margin-bottom: 0.35rem;
+    }
+
+    h2 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    /* Case Studies / Architecture Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.35rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-hover);
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-hover);
+      margin-bottom: 0.65rem;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.7rem;
+      color: var(--text-primary);
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.35rem;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .pill {
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 0.28rem 0.65rem;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .role-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.85rem;
+      box-shadow: var(--shadow);
+    }
+
+    .role-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 1.1rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .role-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .role-company {
+      color: var(--accent-hover);
+      font-weight: 600;
+    }
+
+    .role-date {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .role-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .role-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    .role-list li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .role-list strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Skills Matrix */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    .skill-group {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .skill-group h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.9rem;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-hover);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 860px) {
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .cards-grid,
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        gap: 1rem;
+      }
+      .hide-mobile {
+        display: none;
+      }
+      .hero {
+        padding: 3.75rem 0 3rem;
+      }
+      section {
+        padding: 3.25rem 0;
+      }
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions .btn {
+        width: 100%;
+      }
+      .role-card,
+      .card {
+        padding: 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">NICHOLAS TALBOT<span>.</span></a>
+      <nav>
+        <a href="#work" class="hide-mobile">Architecture</a>
+        <a href="#experience" class="hide-mobile">Experience</a>
+        <a href="#skills" class="hide-mobile">Skills</a>
+        <a href="Nicholas_Talbot_Senior_Software_Engineer_Resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-cta">Resume PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Senior Software Engineer &bull; San Francisco Bay Area
+      </div>
+      <h1>Building resilient, compliant systems that scale.</h1>
+      <p class="hero-subtitle">
+        I'm Nicholas Talbot, a Full-Stack Senior Software Engineer specializing in regulated cloud infrastructure, Electronic Health Record (EHR) integrations, and high-growth web platforms. Currently engineering core healthcare AI infrastructure at Knowtex.
+      </p>
+      <div class="hero-actions">
+        <a href="Nicholas_Talbot_Senior_Software_Engineer_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Resume (PDF)</a>
+        <a href="https://github.com/nicisherenow" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+        <a href="https://www.linkedin.com/in/nicholastalbot" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+        <a href="mailto:talbotnic26@gmail.com" class="btn btn-secondary">Email Me</a>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-value">1,000%</div>
+          <div class="metric-label">User &amp; MRR growth unlocked via GovCloud deployment</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">2 Months</div>
+          <div class="metric-label">End-to-end architecture &amp; launch onto GOV environment</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">&gt;200%</div>
+          <div class="metric-label">Faster internal triage via custom analytics tooling</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">100%</div>
+          <div class="metric-label">Real-time compliance &amp; patient coverage visibility</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & Production Impact -->
+    <section id="work">
+      <div class="section-header">
+        <div class="section-eyebrow">Production Impact</div>
+        <h2>Key Systems &amp; Architecture</h2>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div>
+            <span class="card-tag">Cloud &amp; Compliance</span>
+            <h3>GovCloud Platform Migration</h3>
+            <p>
+              Spearheaded the architecture, security hardening, and full-stack deployment of Knowtex's core application into a government-compliant (GOV) environment within two months—unlocking enterprise contracts and driving 10x MRR growth.
+            </p>
+          </div>
+          <div class="pill-row">
+            <span class="pill">AWS GovCloud</span>
+            <span class="pill">TypeScript</span>
+            <span class="pill">Node.js</span>
+            <span class="pill">HIPAA / Security</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="card-tag">Healthcare Interoperability</span>
+            <h3>Bi-Directional EHR Integrations</h3>
+            <p>
+              Engineered resilient data pipelines and webhook-driven integrations with Electronic Health Record (EHR) systems, automating clinical documentation and chart sync so providers stay focused on patient care.
+            </p>
+          </div>
+          <div class="pill-row">
+            <span class="pill">REST APIs</span>
+            <span class="pill">Webhooks</span>
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">Python / Flask</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="card-tag">Enterprise Tooling &amp; Billing</span>
+            <h3>Compliance Portals &amp; Automated Provisioning</h3>
+            <p>
+              Built internal triage analytics that boosted support speed by 200%, extended external compliance dashboards for enterprise administrators, and automated self-serve onboarding via Stripe.
+            </p>
+          </div>
+          <div class="pill-row">
+            <span class="pill">React</span>
+            <span class="pill">Stripe Billing</span>
+            <span class="pill">OAuth / SSO</span>
+            <span class="pill">Schema Design</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="card-tag">Generative AI &amp; Media</span>
+            <h3>Real-Time WebVTT &amp; AI Transcription</h3>
+            <p>
+              Designed a zero-lag custom WebVTT parser synchronized with live video playback and integrated Deepgram generative AI APIs to automate transcription pipelines, cutting manual captioning time by 66%.
+            </p>
+          </div>
+          <div class="pill-row">
+            <span class="pill">JavaScript</span>
+            <span class="pill">Deepgram AI</span>
+            <span class="pill">Real-Time Parsing</span>
+            <span class="pill">Web Media</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="section-header">
+        <div class="section-eyebrow">Career Track</div>
+        <h2>Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="role-card">
+          <div class="role-header">
+            <div class="role-title">Senior Software Engineer <span class="role-company">&bull; Knowtex</span></div>
+            <div class="role-date">2024 – Present</div>
+          </div>
+          <ul class="role-list">
+            <li><strong>Government Platform &amp; 10x Revenue Growth:</strong> Architected and shipped the core platform onto a government-compliant (GOV) environment within 2 months, unlocking enterprise deals that drove 1,000% active user and MRR growth.</li>
+            <li><strong>EHR Systems Integration:</strong> Designed and built scalable integrations with Electronic Health Record platforms to automate clinical data exchange and eliminate manual provider overhead.</li>
+            <li><strong>Enterprise Compliance &amp; External Admin Portal:</strong> Extended internal administrative tooling into a customer-facing compliance portal delivering 100% real-time visibility into patient coverage and audit readiness.</li>
+            <li><strong>Internal Operations &amp; Analytics Platform:</strong> Built a centralized internal analytics and operational triage dashboard that accelerated engineering and support response times by over 200%.</li>
+            <li><strong>Automated Billing &amp; Self-Serve Onboarding:</strong> Engineered an automated end-to-end subscription and user provisioning pipeline using Stripe to accelerate paid user activation.</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="role-header">
+            <div class="role-title">Software Engineer <span class="role-company">&bull; Open Metaphor (Hackathon)</span></div>
+            <div class="role-date">2023</div>
+          </div>
+          <ul class="role-list">
+            <li><strong>Real-Time Media Parsing:</strong> Engineered a custom WebVTT parser in JavaScript synchronizing live user transcript edits with video playback without UI rendering lag.</li>
+            <li><strong>AI Transcription Pipeline:</strong> Integrated Deepgram generative AI APIs to automate video-to-text transcription workflows, reducing manual captioning time by up to 66%.</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="role-header">
+            <div class="role-title">Autonomous Specialist <span class="role-company">&bull; Transdev Alternative Services</span></div>
+            <div class="role-date">2021 – 2022</div>
+          </div>
+          <ul class="role-list">
+            <li><strong>Software QA &amp; Root-Cause Analysis:</strong> Partnered with cross-functional engineering teams to execute live regression testing on autonomous vehicle software, delivering structured debug reports that improved satisfactory test completion rates by 50%.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills">
+      <div class="section-header">
+        <div class="section-eyebrow">Core Stack</div>
+        <h2>Technical Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <div class="pill-row">
+            <span class="pill">TypeScript</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">Python</span>
+            <span class="pill">SQL</span>
+            <span class="pill">Java</span>
+            <span class="pill">HTML / CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Frontend &amp; Mobile</h3>
+          <div class="pill-row">
+            <span class="pill">React</span>
+            <span class="pill">React Native</span>
+            <span class="pill">Redux</span>
+            <span class="pill">Web Performance</span>
+            <span class="pill">Accessibility</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Backend &amp; Data</h3>
+          <div class="pill-row">
+            <span class="pill">Node.js</span>
+            <span class="pill">Express</span>
+            <span class="pill">Flask</span>
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">RESTful APIs</span>
+            <span class="pill">Webhooks</span>
+            <span class="pill">Schema Design</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Cloud, Security &amp; AI</h3>
+          <div class="pill-row">
+            <span class="pill">AWS</span>
+            <span class="pill">GovCloud Compliance</span>
+            <span class="pill">JWT / OAuth / SSO</span>
+            <span class="pill">Stripe Billing</span>
+            <span class="pill">Generative AI / LLM APIs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 Nicholas Talbot. Built for speed and clarity.</div>
+    <div class="footer-links">
+      <a href="https://github.com/nicisherenow" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/nicholastalbot" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="Nicholas_Talbot_Senior_Software_Engineer_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+      <a href="mailto:talbotnic26@gmail.com">talbotnic26@gmail.com</a>
+    </div>
+  </footer>
+
+</body>
 </html>
